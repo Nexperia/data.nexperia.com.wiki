@@ -1,4 +1,4 @@
-This page introduces the product data model, the attributes and relationships around NXP products. There are different variants of a product defined in the product information model at NXP. They are the basic type, product type and sales item.
+This page introduces the product data model, the attributes and relationships around Nexperia products. There are different variants of a product defined in the product information model at Nexperia. They are the basic type, product type and sales item.
 
 ![datamodel](https://cloud.githubusercontent.com/assets/6977741/5342235/aa905540-7efc-11e4-89eb-a764c0d079f7.jpg)
 
