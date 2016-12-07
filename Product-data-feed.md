@@ -7,7 +7,7 @@ The product data feed contains information about all current Nexperia products s
 | id |http://data.nexperia.com/id/sales_items/934054917115| URI |
 | [mpn](http://purl.org/nexperia/schema/v1/orderablePartNumber)|1PS70SB10,115| String |
 | [12nc](http://purl.org/nexperia/schema/v1/has12nc)| 9340 549 17115 | String |
-| [productStatus](http://purl.org/nexperia/schema/v1/productStatus)|http://purl.org/nxp/schema/v1/Rfs | URI |
+| [productStatus](http://purl.org/nexperia/schema/v1/productStatus)|http://purl.org/nexperia/schema/v1/Rfs | URI |
 | [productType](http://purl.org/nexperia/schema/v1/ProductType)| 1PS70SB10  | String |
 | [basicType](http://purl.org/nexperia/schema/v1/BasicType)| 1PS70SB10  | String |
 | title | 1PS70SB10 - Schottky barrier single diode @en-us | String|
@@ -27,8 +27,8 @@ The product data feed contains information about all current Nexperia products s
 
 |  Format     |     URL                              
 | ----------------- |:------------------------------|
-|CSV|https://nexperia.dydra.com/nxp/public-data/basic-data-feed.csv|
-|TSV|https://nexperia.dydra.com/nxp/public-data/basic-data-feed.tsv|
-|XML|https://nexperia.dydra.com/nxp/public-data/basic-data-feed.srx|
-|JSON|https://nexperia.dydra.com/nxp/public-data/basic-data-feed.srj|
-|HTML|https://nexperia.dydra.com/nxp/public-data/basic-data-feed.html|
+|CSV|https://nexperia.dydra.com/nexperia/public-data/basic-data-feed.csv|
+|TSV|https://nexperia.dydra.com/nexperia/public-data/basic-data-feed.tsv|
+|XML|https://nexperia.dydra.com/nexperia/public-data/basic-data-feed.srx|
+|JSON|https://nexperia.dydra.com/nexperia/public-data/basic-data-feed.srj|
+|HTML|https://nexperia.dydra.com/nexperia/public-data/basic-data-feed.html|
