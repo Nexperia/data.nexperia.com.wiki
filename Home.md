@@ -6,3 +6,5 @@ Nexperia uses Linked Data in our product information landscape to get an integra
 
 ![icon](https://rawgit.com/Nexperia/data.nexperia.com/master/nexperia_semweb_cube.svg)
 
+<a href="https://rawgit.com/Nexperia/data.nexperia.com/master/nexperia_semweb_cube.svg"><img src="https://rawgit.com/Nexperia/data.nexperia.com/master/nexperia_semweb_cube.svg" align="right" height="150" width="150" ></a>
+
