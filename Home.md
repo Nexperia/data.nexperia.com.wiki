@@ -1,4 +1,4 @@
-<b>This service is not operational yet, please come back after January 20th 2017</b>
+<b>This service is not operational yet, please come back after February 6th 2017</b>
 
 # Welcome to the Nexperia data wiki!
 
