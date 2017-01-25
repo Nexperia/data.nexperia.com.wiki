@@ -27,8 +27,8 @@ The product data feed contains information about all current Nexperia products s
 
 |  Format     |     URL                              
 | ----------------- |:------------------------------|
-|CSV|https://nexperia.dydra.com/nexperia/public-data/basic-data-feed.csv|
-|TSV|https://nexperia.dydra.com/nexperia/public-data/basic-data-feed.tsv|
-|XML|https://nexperia.dydra.com/nexperia/public-data/basic-data-feed.srx|
-|JSON|https://nexperia.dydra.com/nexperia/public-data/basic-data-feed.srj|
-|HTML|https://nexperia.dydra.com/nexperia/public-data/basic-data-feed.html|
+|CSV|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.csv|
+|TSV|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.tsv|
+|XML|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.srx|
+|JSON|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.srj|
+|HTML|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.html|
