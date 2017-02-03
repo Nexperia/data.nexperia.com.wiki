@@ -8,8 +8,8 @@ The NPI feed has the same data elements as the [product data feed](Product-data-
 
 |  Format     |     URL                              
 | ----------------- |:------------------------------|
-|CSV|https://nexperia.dydra.com/nexperia/public-data/npi-data-feed.csv|
-|TSV|https://nexperia.dydra.com/nexperia/public-data/npi-data-feed.tsv|
-|XML|https://nexperia.dydra.com/nexperia/public-data/npi-data-feed.srx|
-|JSON|https://nexperia.dydra.com/nexperia/public-data/npi-data-feed.srj|
-|HTML|https://nexperia.dydra.com/nexperia/public-data/npi-data-feed.html|
+|CSV|https://www.datahub.nexperia.com/nexperia/public-data/npi-data-feed.csv|
+|TSV|https://www.datahub.nexperia.com/nexperia/public-data/npi-data-feed.tsv|
+|XML|https://www.datahub.nexperia.com/nexperia/public-data/npi-data-feed.srx|
+|JSON|https://www.datahub.nexperia.com/nexperia/public-data/npi-data-feed.srj|
+|HTML|https://www.datahub.nexperia.com/nexperia/public-data/npi-data-feed.html|
