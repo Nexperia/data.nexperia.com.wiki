@@ -3,7 +3,7 @@ The asset metadata feed contains the following information
 
 | Name   |Example value                       | Datatype   |
 | ----------------- |:------------------------------| ---------- |
-| asset    |http://data.nexperia.com/id/published_files/1256618284302| URI |
+| asset    |http://www.data.nexperia.com/id/published_files/1256618284302| URI |
 | asset_URL|http://www.nexperia.com/documents/data_sheet/74LV244.pdf| URI|
 | fileName |74LV244.pdf| String |
 | assetType|http://schema.org/TechArticle | URI |
@@ -17,8 +17,8 @@ The asset metadata feed contains the following information
 
 |  Format     |     URL                              
 | ----------------- |:------------------------------|
-|CSV|https://nexperia.dydra.com/nexperia/public-data/asset-metadata-feed.csv|
-|TSV|https://nexperia.dydra.com/nexperia/public-data/asset-metadata-feed.tsv|
-|XML|https://nexperia.dydra.com/nexperia/public-data/asset-metadata-feed.srx|
-|JSON|https://nexperia.dydra.com/nexperia/public-data/asset-metadata-feed.srj|
-|HTML|https://nexperia.dydra.com/nexperia/public-data/asset-metadata-feed.html|
+|CSV|https://www.datahub.nexperia.com/nexperia/public-data/asset-metadata-feed.csv|
+|TSV|https://www.datahub.nexperia.com/nexperia/public-data/asset-metadata-feed.tsv|
+|XML|https://www.datahub.nexperia.com/nexperia/public-data/asset-metadata-feed.srx|
+|JSON|https://www.datahub.nexperia.com/nexperia/public-data/asset-metadata-feed.srj|
+|HTML|https://www.datahub.nexperia.com/nexperia/public-data/asset-metadata-feed.html|
