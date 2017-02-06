@@ -1,5 +1,3 @@
-<b>This service is not operational yet, please come back after February 6th 2017</b>
-
 # Welcome to the Nexperia data wiki!
 
 Nexperia uses Linked Data in our product information landscape to get an integrated view of our data across various application silos.
