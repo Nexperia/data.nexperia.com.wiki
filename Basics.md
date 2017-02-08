@@ -10,7 +10,7 @@ The data feeds are available in the following formats:
 
 You can access a data feed using a simple HTTP GET request to the relevant URL.
 
-Access to the data feed is available only to registered users. To get access to the feed API, please [email us](mailto:hermanelenbaas@gmail.com;john.walker@semaku.com). Once registered you will receive an API key that can be used to access the feed. Simply pass your key to the data feed URL using the `auth_token` parameter on your request. So if your key is *abc123* you would send a request to `https://nexperia.dydra.com/nxp/public-data/basic-data-feed.srj?auth_token=abc123`.
+Access to the data feed is available only to registered users. To get access to the feed API, please [email us](mailto:herman.elenbaas@nexperia.com;john.walker@semaku.com). Once registered you will receive an API key that can be used to access the feed. Simply pass your key to the data feed URL using the `auth_token` parameter on your request. So if your key is *abc123* you would send a request to `https://nexperia.dydra.com/nxp/public-data/basic-data-feed.srj?auth_token=abc123`.
 
 ## Tracking codes
 
