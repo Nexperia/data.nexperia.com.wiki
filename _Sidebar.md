@@ -6,4 +6,3 @@
   - [NPI data feed](NPI-data-feed)
   - [Asset metadata feed](Asset-metadata-feed)
   - [Asset links](Asset-links)
-* [Package information](Package-Information)
