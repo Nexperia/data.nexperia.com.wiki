@@ -3,8 +3,8 @@ The asset metadata feed contains the following information
 
 | Name   |Example value                       | Datatype   |
 | ----------------- |:------------------------------| ---------- |
-| asset    |http://www.data.nexperia.com/id/published_files/1256618284302| URI |
-| asset_URL|http://www.nexperia.com/documents/data_sheet/74LV244.pdf| URI|
+| asset    |http://www.data.nexperia.com/id/published_files/1256618284302 | URI |
+| asset_URL|http://www.nexperia.com/documents/data_sheet/74LV244.pdf | URI|
 | fileName |74LV244.pdf| String |
 | assetType|http://schema.org/TechArticle | URI |
 | [language](http://schema.org/Language) | en-US| String |
