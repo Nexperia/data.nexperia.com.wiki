@@ -14,7 +14,7 @@ The asset metadata feed contains the following information
 | issueDate|2014-03-13T09:56:46Z| DateTime |
 
 
-##Endpoints
+## Endpoints
 
 |  Format     |     URL                              
 | ----------------- |:------------------------------|
