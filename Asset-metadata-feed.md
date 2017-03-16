@@ -17,8 +17,8 @@ The asset metadata feed contains the following information
 
 |  Format     |     URL                              
 | ----------------- |:------------------------------|
-|CSV|https://www.datahub.nexperia.com/nexperia/public-data/asset-metadata-feed.csv|
-|TSV|https://www.datahub.nexperia.com/nexperia/public-data/asset-metadata-feed.tsv|
-|XML|https://www.datahub.nexperia.com/nexperia/public-data/asset-metadata-feed.srx|
-|JSON|https://www.datahub.nexperia.com/nexperia/public-data/asset-metadata-feed.srj|
-|HTML|https://www.datahub.nexperia.com/nexperia/public-data/asset-metadata-feed.html|
+|CSV|https://www.datahub.nexperia.com/nexperia/public-data/asset-metadata-feed.csv
+|TSV|https://www.datahub.nexperia.com/nexperia/public-data/asset-metadata-feed.tsv
+|XML|https://www.datahub.nexperia.com/nexperia/public-data/asset-metadata-feed.srx
+|JSON|https://www.datahub.nexperia.com/nexperia/public-data/asset-metadata-feed.srj
+|HTML|https://www.datahub.nexperia.com/nexperia/public-data/asset-metadata-feed.html
