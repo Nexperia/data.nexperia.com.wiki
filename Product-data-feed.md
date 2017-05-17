@@ -13,7 +13,7 @@ The product data feed contains information about all current Nexperia products s
 | title | 1PS70SB10 - Schottky barrier single diode @en-us | String|
 | [package](http://purl.org/nxp/schema/v1/package)|SOT323 | String |
 | vp\_URL | http://www.nexperia.com/documents/value_proposition/vp_1355568611711.zip| URI |
-| package\_URL | http://www.nexperia.com/documents/outline_3d/sot323_3d.gif| URI |
+| package\_URL | http://www.nexperia.com/documents/outline_3d/sot323_3d.png| URI |
 | manufacturer\_URL | http://www.nexperia.com/pip/1PS70SB10| URI |
 | datasheet\_URL    | http://www.nexperia.com/documents/data_sheet/1PS70SB10.pdf| URI |
 | oai( Order Acceptance Indicator)| Yes  | String |
