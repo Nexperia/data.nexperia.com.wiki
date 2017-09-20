@@ -14,8 +14,8 @@ The discontinuation/reactivation notes data feed contains information about the 
 | pc_comment |  | string |
 | pc_availability | Standard end-of-life | string |
 | pc_source | Sole source | string |
-| pc_lastTimeBuyDate | 2016-06-30^^<http://www.w3.org/2001/XMLSchema#date> | string |
-| pc_lastTimeDeliveryDate | 2016-12-31^^<http://www.w3.org/2001/XMLSchema#date> | string |
+| pc_lastTimeBuyDate | 2016-06-30^^<http://www.w3.org/2001/XMLSchema#date> | YYYY-MM-DD date |
+| pc_lastTimeDeliveryDate | 2016-12-31^^<http://www.w3.org/2001/XMLSchema#date> | YYYY-MM-DD date |
 
 |  Format     |     URL                              
 | ----------------- |:------------------------------|
