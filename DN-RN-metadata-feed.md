@@ -4,7 +4,7 @@ The discontinuation/reactivation notes data feed contains information about the 
 
 | Name   |Example value                       | Datatype   |
 | ----------------- |:------------------------------| ---------- |
-| id |http://www.data.nexperia.com/id/sales_items/934054917115| URI |
+| 12nc |9340 560 20127| string |
 
 |  Format     |     URL                              
 | ----------------- |:------------------------------|
