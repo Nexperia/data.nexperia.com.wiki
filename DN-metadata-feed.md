@@ -1,0 +1,1 @@
+The discontinuation/reactivation notes (DN/RN) data feed contains information about all public discontinuation and reactivation information of the Nexperia products.
