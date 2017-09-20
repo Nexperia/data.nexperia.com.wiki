@@ -11,6 +11,11 @@ The discontinuation/reactivation notes data feed contains information about the 
 | pcn_issued | 2015-12-30 | YYYY-MM-DD date|
 | pcn_date | 2015-12-31 | YYYY-MM-DD date|
 | replacement_12nc | 9332 153 70215 | string |
+| pc_comment |  | string |
+| pc_availability |  | string |
+| pc_source |  | string |
+| pc_lastTimeBuyDate |  | string |
+| pc_lastTimeDeliveryDate |  | string |
 
 |  Format     |     URL                              
 | ----------------- |:------------------------------|
