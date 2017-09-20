@@ -6,5 +6,5 @@
   - [NPI data feed](NPI-data-feed)
   - [Asset metadata feed](Asset-metadata-feed)
   - [Asset links](Asset-links)
-  - [Discontinuation Reactivation Notes (DN RN) metadata feed](DN-RN-data-feed)
+  - [DN/RN data feed](DN-RN-data-feed)
   
