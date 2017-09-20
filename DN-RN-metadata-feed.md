@@ -4,7 +4,13 @@ The discontinuation/reactivation notes data feed contains information about the 
 
 | Name   |Example value                       | Datatype   |
 | ----------------- |:------------------------------| ---------- |
-| 12nc |9340 560 20127| string |
+| 12nc | 9340 560 20127 | string |
+| mpn | BUK7516-55A,127 | string |
+| pcn_id | 201512008DN | string |
+| pcn_title | 2015 Year-End Product Discontinuation Notification | string |
+| pcn_issued | 2015-12-30 | date YYYY-MM-DD |
+| pcn_date | 2015-12-31 | date YYYY-MM-DD |
+| replacement_12nc | 9332 153 70215 | string |
 
 |  Format     |     URL                              
 | ----------------- |:------------------------------|
