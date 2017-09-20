@@ -1,21 +1,21 @@
 The discontinuation/reactivation notes data feed contains information about the lifecycle changes of the Nexperia products.
 
 ## Data Elements
-
+										
 | Name   |Example value                       | Datatype   |
 | ----------------- |:------------------------------| ---------- |
-| 12nc | 9340 560 20127 | string |
-| mpn | BUK7516-55A,127 | string |
+| 12nc | 9340 685 95315 | string |
+| mpn | PMEG1201AESFYL | string |
 | pcn_id | 201512008DN | string |
 | pcn_title | 2015 Year-End Product Discontinuation Notification | string |
-| pcn_issued | 2015-12-30 | YYYY-MM-DD date|
-| pcn_date | 2015-12-31 | YYYY-MM-DD date|
-| replacement_12nc | 9332 153 70215 | string |
+| pcn_issued | 2015-12-30^^<http://www.w3.org/2001/XMLSchema#date> | YYYY-MM-DD date|
+| pcn_date | 2015-12-31^^<http://www.w3.org/2001/XMLSchema#date> | YYYY-MM-DD date|
+| replacement_12nc | 9340 652 36315 | string |
 | pc_comment |  | string |
-| pc_availability |  | string |
-| pc_source |  | string |
-| pc_lastTimeBuyDate |  | string |
-| pc_lastTimeDeliveryDate |  | string |
+| pc_availability | Standard end-of-life | string |
+| pc_source | Sole source | string |
+| pc_lastTimeBuyDate | 2016-06-30^^<http://www.w3.org/2001/XMLSchema#date> | string |
+| pc_lastTimeDeliveryDate | 2016-12-31^^<http://www.w3.org/2001/XMLSchema#date> | string |
 
 |  Format     |     URL                              
 | ----------------- |:------------------------------|
