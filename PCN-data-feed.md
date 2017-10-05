@@ -1,4 +1,4 @@
-The PCN data feed contains the discontinuation/reactivation notes (DN/RN). This information shows the planned changed in the lifecycle of the Nexperia products.
+The PCN data feed contains the discontinuation/reactivation notes (DN/RN). This information shows the planned changes in the life cycle of the Nexperia products.
 
 ## Data Elements
 										
