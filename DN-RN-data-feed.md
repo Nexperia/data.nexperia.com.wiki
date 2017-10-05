@@ -19,8 +19,8 @@ The discontinuation/reactivation notes data feed contains information about the 
 
 |  Format     |     URL                              
 | ----------------- |:------------------------------|
-|CSV|https://qa.datahub.nexperia.com/nexperia/public-data/pcn-feed.csv|
-|TSV|https://qa.datahub.nexperia.com/nexperia/public-data/pcn-feed.tsv|
-|XML|https://qa.datahub.nexperia.com/nexperia/public-data/pcn-feed.srx|
-|JSON|https://qa.datahub.nexperia.com/nexperia/public-data/pcn-feed.srj|
-|HTML|http://qa.datahub.nexperia.com/nexperia/public-data/pcn-feed.html|
+|CSV|https:///www.datahub.nexperia.com/nexperia/public-data/pcn_data_feed.csv|
+|TSV|https:///www.datahub.nexperia.com/nexperia/public-data/pcn_data_feed.tsv|
+|XML|https:///www.datahub.nexperia.com/nexperia/public-data/pcn_data_feed.srx|
+|JSON|https:///www.datahub.nexperia.com/nexperia/public-data/pcn_data_feed.srj|
+|HTML|http://www.datahub.nexperia.com/nexperia/public-data/pcn_data_feed.html|
