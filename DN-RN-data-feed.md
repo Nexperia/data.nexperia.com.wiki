@@ -4,18 +4,18 @@ The discontinuation/reactivation notes data feed contains information about the 
 										
 | Name   |Example value                       | Datatype   |
 | ----------------- |:------------------------------| ---------- |
-| 12nc | 9340 685 95315 | string |
-| mpn | PMEG1201AESFYL | string |
-| pcn_id | 201512008DN | string |
-| pcn_title | 2015 Year-End Product Discontinuation Notification | string |
-| pcn_issued | 2015-12-3 | [date](https://www.w3.org/TR/xmlschema-2/#date) |
-| pcn_date | 2015-12-31 | [date](https://www.w3.org/TR/xmlschema-2/#date) |
-| replacement_12nc | 9340 652 36315 | string |
-| pc_comment |  | string |
-| pc_availability | Standard end-of-life | string |
-| pc_source | Sole source | string |
-| pc_lastTimeBuyDate | 2016-06-30 | [date](https://www.w3.org/TR/xmlschema-2/#date) |
-| pc_lastTimeDeliveryDate | 2016-12-31 | [date](https://www.w3.org/TR/xmlschema-2/#date) |
+| 12NC | 9340 685 95315 | string |
+| OPN | PMEG1201AESFYL | string |
+| BTN| PMEG1201AESF | string |
+| TypeNumber | PMEG1201AESF | string |
+| lastTimeBuyDate | 2016-06-30 | [date](https://www.w3.org/TR/xmlschema-2/#date) |
+| lastTimeDeliveryDate | 2016-12-31 | [date](https://www.w3.org/TR/xmlschema-2/#date) |
+| replacementOPN | PMEG2002AESF,315 | string |
+| replacementBTN | PMEG2002AESF | string |
+| replacementTypeNumber | PMEG2002AESF | string |
+| discontinuationType | FULL WITHDRAWAL | string |
+| noticeCode | 201512008DN | string |
+| noticeIssueDate | 2015-12-30 | [date](https://www.w3.org/TR/xmlschema-2/#date) |
 
 |  Format     |     URL                              
 | ----------------- |:------------------------------|
