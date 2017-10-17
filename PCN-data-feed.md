@@ -23,4 +23,4 @@ The PCN data feed contains the discontinuation/reactivation notes (DN/RN). This 
 |TSV|http://www.datahub.nexperia.com/nexperia/public-data/pcn_data_feed.tsv|
 |XML|http://www.datahub.nexperia.com/nexperia/public-data/pcn_data_feed.srx|
 |JSON|http://www.datahub.nexperia.com/nexperia/public-data/pcn_data_feed.srj|
-|HTML|http://www.datahub.nexperia.com/nexperia/public-data/pcn_data_feed.html|
+|HTML|https://www.datahub.nexperia.com/nexperia/public-data/pcn_data_feed.html|
