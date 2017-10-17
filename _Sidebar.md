@@ -6,5 +6,5 @@
   - [NPI data feed](NPI-data-feed)
   - [Asset metadata feed](Asset-metadata-feed)
   - [Asset links](Asset-links)
-  - [PCN data feed (beta)](PCN-data-feed)
+  - [PCN data feed](PCN-data-feed)
   
