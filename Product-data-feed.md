@@ -23,6 +23,7 @@ The product data feed contains information about all current Nexperia products s
 | [btnProductStatusDate](http://purl.org/nxp/schema/v1/productStatusDate)| 2011-10-13  | Date |
 | specificationStatus | Product  | String |
 | [category](http://purl.org/nxp/schema/v1/marketingCategory)| Nexperia Products >>  Diodes| String |
+
 ##Endpoints
 
 |  Format     |     URL                              
