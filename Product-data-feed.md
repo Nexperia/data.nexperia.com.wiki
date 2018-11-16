@@ -17,8 +17,8 @@ The product data feed contains information about all current Nexperia products s
 | manufacturer\_URL | http://www.nexperia.com/pip/1PS70SB10| URI |
 | datasheet\_URL    | http://www.nexperia.com/documents/data_sheet/1PS70SB10.pdf| URI |
 | oai| Yes  | String |
-| ptLifecycleState| [ACT](http://purl.org/nxp/schema/v1/Act)  | String |
-| btnLifecycleState| [ACT](http://purl.org/nxp/schema/v1/Act)  | String |
+| ptLifecycleState| ACT | String |
+| btnLifecycleState| ACT | String |
 | btnProductStatus| Production  | String |
 | btnProductStatusDate| 2011-10-13  | Date |
 | specificationStatus | Product  | String |
