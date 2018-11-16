@@ -7,7 +7,7 @@ The product data feed contains information about all current Nexperia products s
 | id |http://www.data.nexperia.com/id/sales_items/934054917115| URI |
 | mpn|1PS70SB10,115| String |
 | 12nc| 9340 549 17115 | String |
-| productStatus|http://purl.org/nxp/schema/v1/Rfs | URI |
+| productStatus| Released for supply | String |
 | productType| 1PS70SB10  | String |
 | basicType| 1PS70SB10  | String |
 | title | 1PS70SB10 - Schottky barrier single diode @en-us | String|
@@ -19,7 +19,7 @@ The product data feed contains information about all current Nexperia products s
 | oai| Yes  | String |
 | ptLifecycleState| [ACT](http://purl.org/nxp/schema/v1/Act)  | String |
 | btnLifecycleState| [ACT](http://purl.org/nxp/schema/v1/Act)  | String |
-| btnProductStatus| http://purl.org/nxp/schema/v1/Production  | String |
+| btnProductStatus| Production  | String |
 | btnProductStatusDate| 2011-10-13  | Date |
 | specificationStatus | Product  | String |
 | category| Nexperia Products >>  Diodes| String |
