@@ -3,7 +3,7 @@
 | Name   |Example value                       | Datatype   |
 | ----------------- |:------------------------------| ---------- |
 | asset |http://www.data.nexperia.com/id/published_files/1345618872342 | URI |
-| [part_id](http://data.semaku.com/schema/v1/SalesItem)|http://www.data.nexperia.com/id/sales_items/935287627112 | URI |
+| part_id|http://www.data.nexperia.com/id/sales_items/935287627112 | URI |
 
 ## Endpoints
 
