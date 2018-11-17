@@ -1,4 +1,4 @@
-The New Product Introduction (NPI) data feed consists of products introduced in the last 3 months that have status ['Released for Supply'](http://purl.org/nexperia/schema/v1/Rfs).
+The New Product Introduction (NPI) data feed consists of products introduced in the last 3 months that have status 'Released for Supply'.
 
 ## Data Elements
 
