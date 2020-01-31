@@ -7,5 +7,5 @@ This page introduces the product data model, the attributes and relationships ar
 
 **Product Type**: customer targeted specification that is a specialization of a basic type according to customer specific requirements on form or manufacturing.
 
-**Sales Item**: item of commerce offered for sale to external parties including specific product packing.
+**Sales Item**: item of commerce offered for sale to external parties including specific product packing (also known as orderable part number).
 
