@@ -28,8 +28,8 @@ The product data feed contains information about all current Nexperia products s
 
 |  Format     |     URL     |                         
 | ----------------- |:------------------------------|--------------|
-|CSV|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.csv|comma-separated values|
-|TSV|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.tsv|tab-separated values|
-|XML|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.srx|Extensible Markup Language|
-|JSON|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.srj|JavaScript Object Notation|
-|HTML|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.html|Hypertext Markup Language|
+|CSV|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.csv|comma-separated values
+|TSV|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.tsv|tab-separated values
+|XML|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.srx|Extensible Markup Language
+|JSON|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.srj|JavaScript Object Notation
+|HTML|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.html|Hypertext Markup Language
