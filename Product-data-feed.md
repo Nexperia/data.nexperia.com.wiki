@@ -26,8 +26,8 @@ The product data feed contains information about all current Nexperia products s
 
 ##Endpoints
 
-|  Format     |     URL                              
-| ----------------- |:------------------------------|
+|  Format     |     URL     |                         
+| ----------------- |:------------------------------|--------------|
 |CSV|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.csv|comma-separated values|
 |TSV|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.tsv|tab-separated values|
 |XML|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.srx|Extensible Markup Language|
