@@ -22,8 +22,7 @@ The product data feed contains information about all current Nexperia products s
 | btnProductStatus| Production  | String |
 | btnProductStatusDate| 2011-10-13  | Date |
 | specificationStatus | Product  | String |
-| category| Nexperia Products | Diodes | Schottky diodes and rectifiers | Schottky diodes and rectifiers IF < 1 A
-g |
+| category| Nexperia Products > Diodes > Schottky diodes and rectifiers > Schottky diodes and rectifiers I_F < 1 A |
 
 ##Endpoints
 
