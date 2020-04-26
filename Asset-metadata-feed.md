@@ -4,11 +4,11 @@ The asset metadata feed contains the following information
 
 | Name   |Example value                       | Datatype   |
 | ----------------- |:------------------------------| ---------- |
-| asset    |http://www.data.nexperia.com/id/published_files/1256618284302 | URI |
-| asset_URL|http://www.nexperia.com/documents/data_sheet/74LV244.pdf | URI|
+| asset    |https://www.data.nexperia.com/id/published_files/1256618284302 | URI |
+| asset_URL|https://www.nexperia.com/documents/data_sheet/74LV244.pdf | URI|
 | fileName |74LV244.pdf| String |
 | assetType|Data Sheet | String |
-| [language](http://schema.org/Language) | en-US| String |
+| [language](https://schema.org/Language) | en-US| String |
 | title    |74LV244 - Octal buffer/line driver (3-state)|String|
 | desc     |Octal buffer/line driver (3-State)| String|
 | issueDate|2014-03-13T09:56:46Z| DateTime |
