@@ -2,8 +2,8 @@
 
 | Name   |Example value                       | Datatype   |
 | ----------------- |:------------------------------| ---------- |
-| asset |http://www.data.nexperia.com/id/published_files/1345618872342 | URI |
-| part_id|http://www.data.nexperia.com/id/sales_items/935287627112 | URI |
+| asset |https://www.data.nexperia.com/id/published_files/1345618872342 | URI |
+| part_id|https://www.data.nexperia.com/id/sales_items/935287627112 | URI |
 
 ## Endpoints
 
