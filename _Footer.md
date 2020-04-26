@@ -1,1 +1,1 @@
-Web: http://www.data.nexperia.com/
+Web: https://www.data.nexperia.com/
