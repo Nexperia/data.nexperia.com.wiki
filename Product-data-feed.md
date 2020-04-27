@@ -4,7 +4,7 @@ The product data feed contains information about all current Nexperia products s
 
 | Name   |Example value                       | Datatype   |
 | ----------------- |:------------------------------| ---------- |
-| id |https://www.data.nexperia.com/id/sales_items/934054917115| URI |
+| id |http://www.data.nexperia.com/id/sales_items/934054917115| URI |
 | mpn|1PS70SB10,115| String |
 | 12nc| 9340 549 17115 | String |
 | productStatus| Released for supply | String |
