@@ -5,24 +5,24 @@ The product data feed contains information about all current Nexperia products s
 | Name   |Description|Example value                       | Datatype   |
 | ----------- |:-----------------------------|-------------------------| ---------- |
 | id |unique identification of the product|http://www.data.nexperia.com/id/sales_items/934054917115| URI |
-| mpn |manufacturer part number also sometimes called orderable part number|1PS70SB10,115| String |
+| mpn |manufacturer part number also sometimes called orderable part number (includes packing)|1PS70SB10,115| String |
 | 12nc|numeric identification of the product on mpn/opn level| 9340 549 17115 | String |
 | productStatus|see table below of possible states on mpn/opn product level| Released for supply | String |
-| ptn|Product type| 1PS70SB10  | String |
-| btn|BasicType| 1PS70SB10  | String |
+| ptn|product type| 1PS70SB10  | String |
+| btn|basicType (the function/fit specified product)| 1PS70SB10  | String |
 | title |short description of the product| 1PS70SB10 - Schottky barrier single diode @en-us | String|
 | package|id of the package of the product|SOT323 | String |
-| vp\_URL || https://www.nexperia.com/documents/value_proposition/vp_1355568611711.zip| URI |
-| package\_URL || https://www.nexperia.com/documents/outline_3d/sot323_3d.png| URI |
-| manufacturer\_URL || https://www.nexperia.com/pip/1PS70SB10| URI |
-| datasheet\_URL    || https://www.nexperia.com/documents/data_sheet/1PS70SB10.pdf| URI |
-| oai|Order Acceptence Indicator | Yes  | String |
-| ptLifecycleState|| ACT | String |
-| btnLifecycleState|| ACT | String |
-| btnProductStatus|| Production  | String |
-| btnProductStatusDate|| 2011-10-13  | Date |
-| specificationStatus || Product  | String |
-| category|| Nexperia Products > Diodes > Schottky diodes and rectifiers > Schottky diodes and rectifiers I_F < 1 A | String |
+| vp\_URL |zip file with value proposition elements| https://www.nexperia.com/documents/value_proposition/vp_1355568611711.zip| URI |
+| package\_URL |3D view of the package of the product| https://www.nexperia.com/documents/outline_3d/sot323_3d.png| URI |
+| manufacturer\_URL |home page of product on nexperia.com| https://www.nexperia.com/pip/1PS70SB10| URI |
+| datasheet\_URL    |link to the data sheet (specification) of the product| https://www.nexperia.com/documents/data_sheet/1PS70SB10.pdf| URI |
+| oai|Order Acceptance Indicator | Yes  | String |
+| ptLifecycleState| abbreviation of the lifecycle on product type level| ACT | String |
+| btnLifecycleState| abbreviation of the lifecycle on basic type level| ACT | String |
+| btnProductStatus| lifecycle state on basic type level| Production  | String |
+| btnProductStatusDate| change date of basic type level| 2011-10-13  | Date |
+| specificationStatus | specification state of data sheet| Product  | String |
+| category| full path of categorisation on nexperia.com| Nexperia Products > Diodes > Schottky diodes and rectifiers > Schottky diodes and rectifiers I_F < 1 A | String |
 
 ##Endpoints
 
