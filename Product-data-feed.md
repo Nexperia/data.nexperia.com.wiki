@@ -24,11 +24,16 @@ The product data feed contains information about all current Nexperia products s
 | specificationStatus | specification state of data sheet| Product  | String |
 | category| full path of categorisation on nexperia.com| Nexperia Products > Diodes > Schottky diodes and rectifiers > Schottky diodes and rectifiers I_F < 1 A | String |
 
-## States of product state
+## States of productStatus
 
 | Short description| Name|Description                       | 
 | ----------- |:-----------------------------|-------------------------|
-| Released for Supply |RFS|Product is in full production|
+| Development |DEV|Product is in development|
+| Customer qualification samples|CQS|Customer quality samples available for selected customers|
+| Released for supply |RFS|Product is in full production|
+|Discontinuation of delivery|DOD||
+|Withdrawn|WIT||
+|Obsolete|OBS||
 
 ##Endpoints
 
