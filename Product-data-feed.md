@@ -1,5 +1,15 @@
 The product data feed contains information about all current Nexperia products such as the unique identifier, title, lifecycle status and datasheet URL for each product.
 
+##Endpoints
+
+|  Format     |     URL                           
+| ----------------- |:------------------------------|
+|CSV|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.csv
+|TSV|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.tsv
+|XML|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.srx
+|JSON|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.srj
+|HTML|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.html
+
 ## Data Elements
 
 | Name   |Description|Example value                       | Datatype   |
@@ -35,12 +45,3 @@ The product data feed contains information about all current Nexperia products s
 |Withdrawn|WIT||
 |Obsolete|OBS||
 
-##Endpoints
-
-|  Format     |     URL                           
-| ----------------- |:------------------------------|
-|CSV|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.csv
-|TSV|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.tsv
-|XML|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.srx
-|JSON|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.srj
-|HTML|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.html
