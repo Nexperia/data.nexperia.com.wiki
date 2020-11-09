@@ -5,7 +5,7 @@ The product data feed contains information about all current Nexperia products s
 | Name   |Description|Example value                       | Datatype   |
 | ----------------- |---------------|:------------------------------| ---------- |
 | id ||http://www.data.nexperia.com/id/sales_items/934054917115| URI |
-| mpn (manufacturer part number)|1PS70SB10,115| String |
+| mpn |manufacturer part number|1PS70SB10,115| String |
 | 12nc|| 9340 549 17115 | String |
 | productStatus|| Released for supply | String |
 | productType|| 1PS70SB10  | String |
