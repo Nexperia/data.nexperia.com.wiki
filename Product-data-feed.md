@@ -5,11 +5,11 @@ The product data feed contains information about all current Nexperia products s
 | Name   |Description|Example value                       | Datatype   |
 | ----------------- |---------------|:------------------------------| ---------- |
 | id ||http://www.data.nexperia.com/id/sales_items/934054917115| URI |
-| mpn |manufacturer part number|1PS70SB10,115| String |
+| mpn |manufacturer part number also sometimes called orderabl part number|1PS70SB10,115| String |
 | 12nc|| 9340 549 17115 | String |
-| productStatus|| Released for supply | String |
-| productType|| 1PS70SB10  | String |
-| basicType|| 1PS70SB10  | String |
+| productStatus|See table below of possible states on mpn/opn level| Released for supply | String |
+| ptn|Product type| 1PS70SB10  | String |
+| btn|BasicType| 1PS70SB10  | String |
 | title || 1PS70SB10 - Schottky barrier single diode @en-us | String|
 | package||SOT323 | String |
 | vp\_URL || https://www.nexperia.com/documents/value_proposition/vp_1355568611711.zip| URI |
