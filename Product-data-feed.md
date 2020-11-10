@@ -42,5 +42,5 @@ The product data feed contains information about all current Nexperia products s
 | Customer qualification samples | CQS | Customer quality samples available for selected customers|
 | Released for supply | RFS | Product is in full production|
 | Discontinuation of delivery | DOD | Last time buy|
-| Withdrawn | WIT | End of life of the product |
-| Obsolete | OBS | Also end of life, needs more detail|
+| Withdrawn | WIT | End of life of the product (last time buy is passed) |
+| Obsolete | OBS | End of life ...|
