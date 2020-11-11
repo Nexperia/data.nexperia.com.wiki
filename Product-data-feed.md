@@ -43,4 +43,4 @@ The product data feed contains information about all current Nexperia products s
 | Released for supply | RFS | Product is in full production|
 | Discontinuation of delivery | DOD | Last time buy|
 | Withdrawn | WIT | End of life of the product (last time shipment is completed) |
-| Obsolete | OBS | End of life records are archived|
+| Obsolete | OBS | End of life (records are archived)|
