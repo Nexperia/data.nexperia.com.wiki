@@ -1,6 +1,6 @@
 This page introduces the product data model, the attributes and relationships around Nexperia products. There are different variants of a product defined in the product information model at Nexperia. They are the basic type, product type and sales item.
 
-![datamodel](https://cloud.githubusercontent.com/assets/6977741/5342235/aa905540-7efc-11e4-89eb-a764c0d079f7.jpg)
+![datamodel](https://raw.githubusercontent.com/Nexperia/data.nexperia.com/master/Nexperia%20datafeed-datamodel.jpg)
 
 
 **Basic Type**: customer targeted specification describing and characterizing the physical dimensions (fit) and required behavior (function) of a product intended for sale excluding any packing.
