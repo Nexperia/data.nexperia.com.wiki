@@ -13,7 +13,7 @@ The product data feed contains information about all current Nexperia products s
 ## Data Elements
 
 | Name   |Description|Example value                       | Datatype   |
-| ----------- |:-----------------------------|-------------------------| ---------- |
+| ----------- |-----------------------------|-------------------------| ---------- |
 | id |unique identification of the product|http://www.data.nexperia.com/id/sales_items/934054917115| URI |
 | mpn |manufacturer part number also sometimes called orderable part number (includes packing)|1PS70SB10,115| String |
 | 12nc|numeric identification of the product on mpn/opn level| 9340 549 17115 | String |
