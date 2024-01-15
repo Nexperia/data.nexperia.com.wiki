@@ -35,7 +35,7 @@ The product data feed contains information about all current Nexperia products s
 | specificationStatus | specification state of data sheet| Product  | String |
 | category| full path of categorisation on nexperia.com| Nexperia Products > Diodes > Schottky diodes and rectifiers > Schottky diodes and rectifiers I_F < 1 A | String |
 
-## States of productStatus
+## States for productStatus
 
 | Short description| Name|Description                       | 
 | ----------- |:-----------------------------|-------------------------|
