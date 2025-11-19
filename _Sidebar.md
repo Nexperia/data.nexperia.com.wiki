@@ -4,7 +4,7 @@
   - [The basics](Basics)
   - [Product data feed](Product-data-feed)
   - [Package data feed](Package-data-feed)
-  - [Asset metadata feed] deprecated (Asset-metadata-feed-%28deprecated%29)
+  - [Asset metadata feed - deprecated](Asset-metadata-feed-%28deprecated%29)
   - [Asset links](Asset-links)
   - [PCN data feed](PCN-data-feed)
   
