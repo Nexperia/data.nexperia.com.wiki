@@ -1,6 +1,6 @@
 The product data feed contains information about all current Nexperia products such as the unique identifier, title, lifecycle status and datasheet URL for each product.
 
-##Endpoints
+## Endpoints
 
 |  Format     |     URL                           
 | ----------------- |:------------------------------|
