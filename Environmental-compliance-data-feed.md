@@ -4,7 +4,7 @@ This feed extends the product data feed with CCC (Chemical Content Creator) comp
 
 **Data sources and refresh schedules:**
 - **Product data** (identification, status, URLs): Refreshed hourly during working hours (CET)
-- **CCC compliance data** (RoHS, REACH, ELV, PFAS, halogen-free): Refreshed weekly
+- **CCC compliance data** (RoHS, REACH, ELV, PFAS, halogen-free, product weight): Refreshed weekly
 
 **Note:** Products with status DEV (Development), WIT (Withdrawn), and OBS (Obsolete) are excluded from this feed. These represent products not available for sale.
 
@@ -14,11 +14,11 @@ This feed extends the product data feed with CCC (Chemical Content Creator) comp
 |--------|-----|--------------|
 | CSV | [env-compliance-data-feed.csv](https://www.datahub.nexperia.com/nexperia/public-data/env-compliance-data-feed.csv) | ~10 MB |
 | TSV | [env-compliance-data-feed.tsv](https://www.datahub.nexperia.com/nexperia/public-data/env-compliance-data-feed.tsv) | ~14 MB |
-| XML | [env-compliance-data-feed.xml](https://www.datahub.nexperia.com/nexperia/public-data/env-compliance-data-feed.xml) | ~36 MB |
+| XML | [env-compliance-data-feed.xml](https://www.datahub.nexperia.com/nexperia/public-data/env-compliance-data-feed.xml) | ~39 MB |
 | JSON | [env-compliance-data-feed.json](https://www.datahub.nexperia.com/nexperia/public-data/env-compliance-data-feed.json) | - |
 | HTML | [env-compliance-data-feed.html](https://www.datahub.nexperia.com/nexperia/public-data/env-compliance-data-feed.html) | - |
 
-The feed contains approximately 16,000 products. File sizes measured January 2026.
+The feed contains approximately 16,000 products. File sizes measured February 2026.
 
 **Note:** The JSON and HTML endpoints open the Dydra SPARQL query browser, where users can write custom SPARQL queries against the dataset. Use CSV, TSV, or XML for direct data downloads.
 
@@ -76,11 +76,22 @@ print(svhc_products[["mpn", "svhcSubstances"]])
 |------|-------------|---------------|----------|
 | manufacturer_url | Product page on nexperia.com | `https://www.nexperia.com/product/BAS85` | URI |
 | datasheet_url | Link to product datasheet | `https://assets.nexperia.com/documents/data-sheet/BAS85.pdf` | URI |
+
+### Other product attributes
+
+| Name | Description | Example value | Datatype |
+|------|-------------|---------------|----------|
 | oai | Order acceptance indicator | `Yes` | String |
 
 ---
 
 *The following fields are sourced from CCC and refreshed weekly:*
+
+### Physical attributes
+
+| Name | Description | Example value | Datatype |
+|------|-------------|---------------|----------|
+| productWeight | Product weight in milligrams | `1.14764` | Decimal |
 
 ### RoHS/Halogen-free (RHF)
 
@@ -148,6 +159,8 @@ The following fields may be empty:
 | `euRohsExemptions` | `euRohsStatus` = `Compliant without exemptions` |
 | `cnRohsExemptions` | `cnRohsStatus` = `Compliant without exemptions` |
 | `elvExemptions` | `elvStatus` = `Compliant without exemptions` |
+| `specificationStatus` | Not specified |
+| `productWeight` | Weight data not available for product |
 | `manufacturer_url` | `btnProductStatus` = `End of life` |
 
 ## Valid values
