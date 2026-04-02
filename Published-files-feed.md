@@ -16,7 +16,7 @@ Documents about products (basic types)
 
 | Name|Description                  |Example value                       |Datatype|
 | --------- |-----------------------------|-------------------------| ---------- |
-| basicType| (element) | An element, the product, category group id or package name | BAV99 | String|
+| basicType| basicType (the function/fit specified product) | BAV99 | String|
 | fileName| Code identifying a defacto industry term for a package type|SC-70| String |
 | publicationId | The actual quantity of potential terminal positions which are occupied|3| integer |
 | documentType| Description of the nominal dimensions in mm (L x W x H or L x D) of a package outline or a die device | 2 x 1.25 x 0.95 | String |
