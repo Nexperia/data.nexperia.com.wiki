@@ -17,10 +17,10 @@ Documents about products (basic types)
 | Name|Description                  |Example value                       |Datatype|
 | --------- |-----------------------------|-------------------------| ---------- |
 | basicType| basicType (the function/fit specified product) | BAV99 | String|
-| fileName| Code identifying a defacto industry term for a package type|SC-70| String |
-| publicationId | The actual quantity of potential terminal positions which are occupied|3| integer |
-| documentType| Description of the nominal dimensions in mm (L x W x H or L x D) of a package outline or a die device | 2 x 1.25 x 0.95 | String |
-| description | 3D view of the package of the product | https://assets.nexperia.com/documents/outline-3d/sot323_3d.svg | URI |
-| InLanguage | Home page for package information | https://www.nexperia.com/packages/SOT323 | URI |
-| publicationDate| Home page for package information | https://www.nexperia.com/packages/SOT323 | URI |
-| contentUrl| Home page for package information | https://www.nexperia.com/packages/SOT323 | URI |
+| fileName| Name of the file (including file type) |BAV99.pdf | String |
+| publicationId | Unique ID of the document | 1677084762312 | string|
+| documentType| class of the document (data sheet, user manual, brochure, etc.)| Data sheet | String |
+| description | Title (one sentence description) of the document | High-speed switching diodes | String |
+| InLanguage | Language of the document (normally us-en | en-US | String |
+| publicationDate| Release date of the document | 2023-02-24Z | date|
+| contentUrl| location of the file | https://assets.nexperia.com/documents/data-sheet/BAV99_SER.pdf | URI |
