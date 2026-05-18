@@ -22,7 +22,7 @@ The published files feed contains information about all current Nexperia documen
 | documentType| class of the document (data sheet, user manual, brochure, etc.)| Data sheet | String |
 | description | title (one sentence description) of the document | High-speed switching diodes | String |
 | inLanguage | language of the document (normally us-en | en-US | String |
-| publicationDate| release date of the document | 2023-02-24Z | date|
+| publicationDate| release date of the document | 2023-02-24Z | Date|
 | contentUrl| location of the file | https://assets.nexperia.com/documents/data-sheet/BAV99_SER.pdf | URI |
 
 ## Documents about package (package outline version)
@@ -45,5 +45,5 @@ The published files feed contains information about all current Nexperia documen
 | documentType| class of the document (data sheet, user manual, brochure, etc.)| Package information | String |
 | description | title (one sentence description) of the document | plastic, surface-mounted package; 3 leads; 1.3 mm pitch; 2 mm x 1.25 mm x 0.95 mm body | String |
 | inLanguage | language of the document (normally us-en | en-US | String |
-| publicationDate| release date of the document | 2022-05-27 | date|
+| publicationDate| release date of the document | 2022-05-27 | Date|
 | contentUrl| location of the file | https://assets.nexperia.com/documents/package-information/SOT323.pdf | URI |
