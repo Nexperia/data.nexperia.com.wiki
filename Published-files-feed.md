@@ -39,7 +39,7 @@ Documents about package (package outline version)
 
 | Name|Description                  |Example value                       |Datatype|
 | --------- |-----------------------------|-------------------------| ---------- |
-| POV| id of the package of the product | SOT323| String|
+| POV| id of the package | SOT323| String|
 | fileName| name of the file (including file type) | SOT323.pdf | String |
 | publicationId | unique ID of the document | 1454928408459| string|
 | documentType| class of the document (data sheet, user manual, brochure, etc.)| Package information | String |
