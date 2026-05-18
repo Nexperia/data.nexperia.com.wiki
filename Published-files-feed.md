@@ -18,7 +18,7 @@ The published files feed contains information about all current Nexperia documen
 | --------- |-----------------------------|-------------------------| ---------- |
 | basicType| basicType (the function/fit specified product) | BAV99 | String|
 | fileName| name of the file (including file type) |BAV99.pdf | String |
-| publicationId | unique ID of the document | 1677084762312 | string|
+| publicationId | unique ID of the document | 1677084762312 | String|
 | documentType| class of the document (data sheet, user manual, brochure, etc.)| Data sheet | String |
 | description | title (one sentence description) of the document | High-speed switching diodes | String |
 | inLanguage | language of the document (normally us-en | en-US | String |
@@ -41,7 +41,7 @@ The published files feed contains information about all current Nexperia documen
 | --------- |-----------------------------|-------------------------| ---------- |
 | POV| id of the package (package outline version) | SOT323| String|
 | fileName| name of the file (including file type) | SOT323.pdf | String |
-| publicationId | unique ID of the document | 1454928408459| string|
+| publicationId | unique ID of the document | 1454928408459| String|
 | documentType| class of the document (data sheet, user manual, brochure, etc.)| Package information | String |
 | description | title (one sentence description) of the document | plastic, surface-mounted package; 3 leads; 1.3 mm pitch; 2 mm x 1.25 mm x 0.95 mm body | String |
 | inLanguage | language of the document (normally us-en | en-US | String |
