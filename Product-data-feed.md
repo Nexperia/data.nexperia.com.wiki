@@ -10,7 +10,7 @@ The product data feed contains information about all current Nexperia products s
 |JSON|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.srj
 |HTML|https://www.datahub.nexperia.com/nexperia/public-data/basic-data-feed.html
 
-## Data Elements
+## Data elements
 
 | Name|Description                  |Example value                       |Datatype|
 | --------- |-----------------------------|-------------------------| ---------- |
