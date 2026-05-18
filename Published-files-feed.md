@@ -1,4 +1,4 @@
-The published files feed contains information about all current Nexperia documents. This is organized per information element, products (basic types), categories, groeps and packages
+The published files feed contains information about all current Nexperia documents. This is organized per information element, products (basic types) and packages
 
 ##Endpoints
 
