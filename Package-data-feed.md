@@ -10,7 +10,7 @@ The package data feed contains information about all current Nexperia packages s
 |JSON|https://www.datahub.nexperia.com/nexperia/public-data/Packages-Data-Feed.srj
 |HTML|https://www.datahub.nexperia.com/nexperia/public-data/Packages-Data-Feed.html
 
-## Data Elements
+## Data elements
 
 | Name|Description                  |Example value                       |Datatype|
 | --------- |-----------------------------|-------------------------| ---------- |
