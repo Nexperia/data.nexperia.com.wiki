@@ -2,7 +2,7 @@ The published files feed contains information about all current Nexperia documen
 
 ##Endpoints
 
-# Documents about products (basic types)
+## Documents about products (basic types)
 
 |  Format     |     URL                           
 | ----------------- |:------------------------------|
@@ -25,7 +25,7 @@ The published files feed contains information about all current Nexperia documen
 | publicationDate| release date of the document | 2023-02-24Z | date|
 | contentUrl| location of the file | https://assets.nexperia.com/documents/data-sheet/BAV99_SER.pdf | URI |
 
-# Documents about package (package outline version)
+## Documents about package (package outline version)
 
 |  Format     |     URL                           
 | ----------------- |:------------------------------|
