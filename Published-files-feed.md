@@ -24,3 +24,26 @@ Documents about products (basic types)
 | InLanguage | language of the document (normally us-en | en-US | String |
 | publicationDate| release date of the document | 2023-02-24Z | date|
 | contentUrl| location of the file | https://assets.nexperia.com/documents/data-sheet/BAV99_SER.pdf | URI |
+
+Documents about package (package outline version)
+
+|  Format     |     URL                           
+| ----------------- |:------------------------------|
+|CSV|https://www.datahub.nexperia.com/nexperia/public-data/published_files_package.csv
+|TSV|https://www.datahub.nexperia.com/nexperia/public-data/published_files_package.tsv
+|XML|https://www.datahub.nexperia.com/nexperia/public-data/published_files_package.srx
+|JSON|https://www.datahub.nexperia.com/nexperia/public-data/published_files_package.srj
+|HTML|https://www.datahub.nexperia.com/nexperia/public-data/published_files_package.html
+
+## Data Elements
+
+| Name|Description                  |Example value                       |Datatype|
+| --------- |-----------------------------|-------------------------| ---------- |
+| POV| id of the package of the product | SOT323| String|
+| fileName| name of the file (including file type) | SOT323.pdf | String |
+| publicationId | unique ID of the document | 1454928408459| string|
+| documentType| class of the document (data sheet, user manual, brochure, etc.)| Package information | String |
+| description | title (one sentence description) of the document | plastic, surface-mounted package; 3 leads; 1.3 mm pitch; 2 mm x 1.25 mm x 0.95 mm body | String |
+| InLanguage | language of the document (normally us-en | en-US | String |
+| publicationDate| release date of the document | 022-05-27 | date|
+| contentUrl| location of the file | https://assets.nexperia.com/documents/package-information/SOT323.pdf | URI |
